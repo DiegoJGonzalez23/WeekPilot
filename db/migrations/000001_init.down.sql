@@ -1,0 +1,7 @@
+DROP TABLE IF EXISTS checkins;
+DROP TABLE IF EXISTS plan_blocks;
+DROP TABLE IF EXISTS plans;
+DROP TABLE IF EXISTS tasks;
+DROP TABLE IF EXISTS user_preferences;
+DROP TABLE IF EXISTS users;
+

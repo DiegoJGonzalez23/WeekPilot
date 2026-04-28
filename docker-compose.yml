@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: weekpilot-postgres
+    environment:
+      POSTGRES_DB: weekpilot
+      POSTGRES_USER: weekpilot
+      POSTGRES_PASSWORD: weekpilot
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U weekpilot -d weekpilot"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  postgres-data:
