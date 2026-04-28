@@ -1,9 +1,10 @@
 .DS_Store
 .env
 .env.local
+AGENTS.md
+design.md
 node_modules/
 .next/
 dist/
 tmp/
 coverage/
-
